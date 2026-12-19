@@ -1,53 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JavaScript Objects — 25 Practice Questions (Answers)</title>
-<style>
-  body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
-  header { background: #1e293b; padding: 24px 16px; text-align: center; }
-  header h1 { margin: 0 0 6px; font-size: 22px; }
-  header p { margin: 0; color: #94a3b8; }
-  main { max-width: 820px; margin: 0 auto; padding: 16px; }
-  h2 { font-size: 17px; margin: 28px 0 8px; color: #f8fafc; }
-  pre { background: #020617; border: 1px solid #334155; border-radius: 8px;
-        padding: 14px; overflow-x: auto; font-size: 13px; line-height: 1.5;
-        white-space: pre-wrap; word-break: break-word; }
-  .output { border-color: #166534; }
-  a { color: #38bdf8; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
-<header>
-  <h1>JavaScript Objects — 25 Practice Questions</h1>
-  <p>Chapter 04 • Data Structures in JavaScript — Answer Code</p>
-</header>
-<main>
-  <h2>Output (result of running the code)</h2>
-  <pre class="output" id="output">Running…</pre>
-  <h2>Answer Code (<a href="answers.js">answers.js</a>)</h2>
-  <pre id="code">Loading…</pre>
-</main>
-<script>
-  // Capture console.log output from answers.js and show it on the page
-  const lines = [];
-  const originalLog = console.log;
-  console.log = function (...args) {
-    lines.push(args.map(a =>
-      typeof a === "object" ? JSON.stringify(a, null, 2) : String(a)
-    ).join(" "));
-    originalLog.apply(console, args);
-  };
-</script>
-<script src="answers.js"></script>
-<script>
-  document.getElementById("output").textContent = lines.join("\n");
-  fetch("answers.js")
-    .then(r => r.text())
-    .then(t => { document.getElementById("code").textContent = t; })
-    .catch(() => { document.getElementById("code").textContent =
-      "Open answers.js to see the code."; });
-</script>
+    <script src="app.js"></script>
 </body>
 </html>
